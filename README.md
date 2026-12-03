@@ -8,3 +8,5 @@ Pages served by GitHub Pages.
 - [Word Dice Buddy: support](https://damonws.github.io/word-dice-buddy/support/)
 - [Net Word Grid: privacy policy](https://damonws.github.io/net-word-grid/privacy/)
 - [Net Word Grid: support](https://damonws.github.io/net-word-grid/support/)
+- [Bonanza Word Game: privacy policy](https://damonws.github.io/bonanza-word-game/privacy/)
+- [Bonanza Word Game: support](https://damonws.github.io/bonanza-word-game/support/)
