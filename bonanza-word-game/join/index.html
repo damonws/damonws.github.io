@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>Bonanza Word Game: Join a game</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="apple-itunes-app" content="app-id=6838509034">
+<style>
+  body { font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+         max-width: 40rem; margin: 0 auto; padding: 2rem 1rem 3rem; text-align: center; }
+  h1 { font-size: 1.7rem; margin-bottom: 0.2rem; }
+  .sub { color: GrayText; margin-top: 0; }
+  .code { font: bold 2.6rem ui-monospace, Menlo, monospace; letter-spacing: 0.15em; margin: 1.2rem 0 0.4rem; }
+  .steps { text-align: left; display: inline-block; }
+  a { color: #0a64d6; }
+  @media (prefers-color-scheme: dark) { a { color: #5aa2ff; } }
+</style>
+</head>
+<body>
+<h1>Bonanza Word Game</h1>
+<p class="sub">You're invited to a game.</p>
+
+<div id="invite" hidden>
+  <p class="code" id="code"></p>
+  <p class="sub">Game code</p>
+</div>
+
+<ol class="steps">
+  <li>Get <a href="https://apps.apple.com/app/id6838509034">Bonanza Word Game</a>
+      from the App Store (free, iPhone).</li>
+  <li>Open it and tap <strong>Join</strong>.</li>
+  <li>Enter the code<span id="the-code"></span>.</li>
+</ol>
+
+<p class="sub">With the app installed, links like this one open it on the
+Join page with the code filled in.</p>
+
+<p><a href="../support/">Help and support</a></p>
+
+<script>
+  const code = (new URLSearchParams(location.search).get("code") || "").toUpperCase().replace(/[^A-Z]/g, "");
+  if (code.length === 6) {
+    document.getElementById("code").textContent = code;
+    document.getElementById("invite").hidden = false;
+    document.getElementById("the-code").textContent = " " + code;
+    document.querySelector('meta[name="apple-itunes-app"]').content =
+      "app-id=6838509034, app-argument=" + location.href;
+  }
+</script>
+</body>
+</html>

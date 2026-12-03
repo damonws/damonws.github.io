@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["54GQSQCVFE.com.damonws.NetWordGrid"],
+        "components": [
+          { "/": "/bonanza-word-game/join/*", "comment": "Bonanza Word Game invites: ?code=ABCDEF" }
+        ]
+      }
+    ]
+  }
+}

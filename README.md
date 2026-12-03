@@ -10,3 +10,6 @@ Pages served by GitHub Pages.
 - [Net Word Grid: support](https://damonws.github.io/net-word-grid/support/)
 - [Bonanza Word Game: privacy policy](https://damonws.github.io/bonanza-word-game/privacy/)
 - [Bonanza Word Game: support](https://damonws.github.io/bonanza-word-game/support/)
+- [Bonanza Word Game: join a game](https://damonws.github.io/bonanza-word-game/join/?code=ABCDEF)
+  (invite links; `.well-known/apple-app-site-association` opens them in the
+  app, and `_config.yml` has Jekyll publish that folder)
